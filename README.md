@@ -39,7 +39,7 @@ En este proyecto se resuelve una instancia de **50 ciudades** generadas aleatori
 | **Tiempo de ejecución** | ~60 s (límite del solver) | < 5 s |
 | **Tipo de solución** | Exacta | Aproximada |
 
-> **Nota:** los valores concretos dependen del hardware. Ejecuta el script para obtener tus propios resultados.
+> **Nota:** como observamos en el resultado final, la solución no llega a ser exacta por límite de tiempo, e incluso el GA la mejora a la solución clásica.
 
 ---
 
@@ -85,19 +85,6 @@ El GA implementado incorpora varias mejoras sobre un esquema básico:
 
 ---
 
-## Estructura del proyecto
-
-```
-TSP-Julia/
-├── tsp_solver.jl        # Script principal
-├── images/
-│   ├── tour_mtz.png     # Grafo del tour (solución exacta)
-│   └── tour_ga.png      # Grafo del tour (algoritmo genético)
-└── README.md
-```
-
----
-
 ## Requisitos
 
 - **Julia** ≥ 1.9
@@ -132,14 +119,3 @@ Las imágenes se guardan automáticamente en la carpeta `images/`.
 - **GLPK** — solver de programación lineal y entera (open source)
 - **GraphPlot + Compose + Cairo** — visualización de grafos y exportación a PNG
 
----
-
-## Autor
-
-*Tu nombre* — [GitHub](https://github.com/tu-usuario) · [LinkedIn](https://linkedin.com/in/tu-perfil)
-
----
-
-## Licencia
-
-Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
